@@ -156,3 +156,5 @@ class TernarySearchTrie(object):
 `
 切词输入： u"大学生活动中心"
 切词结果： 大学生/活动/中心/
+# 5. github地址
+https://github.com/wyz1989/Segment
