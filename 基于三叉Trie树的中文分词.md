@@ -12,7 +12,8 @@
 
 三叉搜索树查找效率和树的高度相关，词典输入顺序不同会得到完全不一样的搜索树，因此构造树的时候应该尽量使得树平衡。下面代码片段通过对词典进行排序和输入顺序调整， 来达到使得构造出来的三叉搜索树平衡的目的。
 
-`def outputBalancedDict(outputDict, sort_dict, offset, length):
+```
+def outputBalancedDict(outputDict, sort_dict, offset, length):
     if length < 1:
         return 
     mid = length / 2
