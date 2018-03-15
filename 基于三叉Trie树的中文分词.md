@@ -102,7 +102,7 @@ class TernarySearchTrie(object):
 # 3.中文切词
 构造好三叉搜索树后我们就可以用搜索树进行中文切词。 切除的思想是通过正向最大长度匹配法，每次从三叉搜索树中查询出最长的匹配作为切词结果， 实现代码如下所示：
 
-`class Segment(object):
+```class Segment(object):
     def __init__(self, root, text):
         self.tst = root
         ##当前切分位置
